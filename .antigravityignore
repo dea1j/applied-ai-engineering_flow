@@ -1,0 +1,17 @@
+# Keep agent context lean
+.venv/
+venv/
+__pycache__/
+.git/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large raw datasets & binary archives
+data/raw/
+*.parquet
+*.zip
+*.tar.gz
+*.tgz
+*.bin
+*.pt
+*.safetensors
