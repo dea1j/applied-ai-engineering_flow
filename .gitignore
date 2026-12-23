@@ -23,4 +23,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Local tooling & setup notes (keep off GitHub)
 GEMINI.md
+SETUP_PLAN.md
+.antigravityignore
+
